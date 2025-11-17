@@ -33,5 +33,5 @@ jobs:
       - name: Upload production-ready build
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          folder: build   # If you use Vite, change 'build' to 'dist'
+          folder: dist   # <-- correct indentation + correct folder
           branch: gh-pages
